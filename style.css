@@ -147,7 +147,7 @@ img {
   letter-spacing: 0.02em;
   cursor: pointer;
   border: 1px solid transparent;
-  transition: background-color var(--transition), border-color var(--transition), color var(--transition);
+  transition: background-color var(--transition), border-color var(--transition), color var(--transition), transform var(--transition);
   font-family: inherit;
 }
 
@@ -160,6 +160,7 @@ img {
 .btn-primary:hover {
   background: var(--accent-dark);
   border-color: var(--accent-dark);
+  transform: translateY(-1px);
 }
 
 .btn-outline {
@@ -171,6 +172,7 @@ img {
 .btn-outline:hover {
   border-color: var(--accent);
   color: var(--accent-dark);
+  transform: translateY(-1px);
 }
 
 /* ---------- Header ---------- */
@@ -222,6 +224,7 @@ img {
   color: var(--text-secondary);
   padding: 0.25rem 0;
   border-bottom: 1px solid transparent;
+  transition: color var(--transition), border-color var(--transition);
 }
 
 .nav-list a:hover,
@@ -296,6 +299,7 @@ img {
   color: var(--text-secondary);
   margin-bottom: 2rem;
   max-width: 470px;
+  line-height: 1.6;
 }
 
 .hero-actions {
@@ -344,7 +348,6 @@ img {
   width: 100%;
   max-width: 380px;
   aspect-ratio: 4 / 5;
-  /* leave room for the offset outline */
   margin: 0 18px 18px 0;
 }
 
@@ -396,6 +399,14 @@ img {
   color: var(--text);
 }
 
+.about-lead {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  line-height: 1.55;
+  color: var(--text);
+  margin-bottom: 1.25rem;
+}
+
 /* ---------- Experience Timeline ---------- */
 .experience {
   padding: 7rem 0;
@@ -420,7 +431,7 @@ img {
 
 .timeline-item {
   position: relative;
-  padding: 0 0 3.5rem 3rem;
+  padding: 0 0 4rem 3rem;
 }
 
 .timeline-item:last-child {
@@ -430,7 +441,7 @@ img {
 .timeline-badge {
   position: absolute;
   left: 0;
-  top: 0.45rem;
+  top: 0.55rem;
   width: 13px;
   height: 13px;
   border-radius: 50%;
@@ -470,26 +481,28 @@ img {
   color: var(--text);
 }
 
-.timeline-content p {
+.job-description {
   color: var(--text-secondary);
-  margin-bottom: 1.1rem;
+  margin-bottom: 1rem;
   font-size: 0.98rem;
+  line-height: 1.6;
 }
 
-.job-highlights {
+.job-responsibilities {
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
 }
 
-.job-highlights li {
+.job-responsibilities li {
   color: var(--text-secondary);
   font-size: 0.95rem;
   padding-left: 1.3rem;
   position: relative;
+  line-height: 1.55;
 }
 
-.job-highlights li::before {
+.job-responsibilities li::before {
   content: "";
   position: absolute;
   left: 0;
@@ -508,6 +521,27 @@ img {
 
 .competencies-grid {
   display: grid;
+  gap: 1.25rem;
+}
+
+.competency-category {
+  grid-column: 1 / -1;
+}
+
+.competency-category-title {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.competency-category-grid {
+  display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 1.25rem;
 }
@@ -517,14 +551,16 @@ img {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 1.75rem 1.6rem;
-  transition: border-color var(--transition);
+  transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
 }
 
 .competency-card:hover {
   border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-soft);
 }
 
-.competency-card h3 {
+.competency-card h4 {
   font-size: 1rem;
   font-weight: 600;
   margin-bottom: 0.4rem;
@@ -535,6 +571,78 @@ img {
   color: var(--text-secondary);
   font-size: 0.92rem;
   line-height: 1.6;
+}
+
+/* ---------- Contact & Networking ---------- */
+.contact {
+  padding: 7rem 0;
+  background: var(--surface);
+  border-top: 1px solid var(--border-soft);
+}
+
+.contact-content {
+  max-width: var(--max-width-narrow);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-intro p {
+  color: var(--text-secondary);
+  font-size: 1.08rem;
+  line-height: 1.85;
+  margin-bottom: 2.5rem;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.contact-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.contact-value {
+  color: var(--text);
+  font-weight: 500;
+  word-break: break-all;
+}
+
+.contact-value:hover {
+  color: var(--accent-dark);
+}
+
+.linkedin-placeholder {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.placeholder-note {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.contact-cta {
+  margin-top: 0.5rem;
 }
 
 /* ---------- QR Code Section ---------- */
@@ -557,32 +665,44 @@ img {
   max-width: 360px;
   width: 100%;
   box-shadow: var(--shadow-soft);
+  transition: box-shadow var(--transition);
+}
+
+.qr-card:hover {
+  box-shadow: var(--shadow);
 }
 
 .qr-image {
-  width: 220px;
-  height: 220px;
-  margin: 0 auto;
+  width: 260px;
+  height: 260px;
+  margin: 0 auto 1.25rem;
   background: #fff; /* keep a white quiet zone around the code */
   image-rendering: pixelated;
+  border-radius: var(--radius);
 }
 
-.qr-placeholder {
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1rem;
+.qr-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform var(--transition);
 }
 
-.qr-note {
-  color: var(--text-secondary);
-  font-size: 0.9rem;
-  max-width: 260px;
+.qr-link:hover {
+  transform: scale(1.02);
+}
+
+.qr-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: var(--radius);
 }
 
 .qr-caption {
-  margin-top: 1.25rem;
+  margin-top: 0;
   font-family: var(--font-serif);
   font-size: 1.3rem;
   font-weight: 600;
@@ -594,10 +714,10 @@ img {
   font-size: 0.82rem;
   color: var(--muted);
   word-break: break-all;
+  margin-bottom: 1.5rem;
 }
 
 .qr-downloads {
-  margin-top: 1.5rem;
   display: flex;
   gap: 0.6rem;
   justify-content: center;
@@ -647,6 +767,13 @@ img {
   color: #c4a584;
 }
 
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  align-items: flex-start;
+}
+
 .footer-email {
   color: #fff;
   font-weight: 500;
@@ -656,6 +783,19 @@ img {
 
 .footer-email:hover {
   color: #c4a584;
+}
+
+.footer-linkedin {
+  color: #a39b90;
+  font-size: 0.85rem;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.footer-linkedin .placeholder-note {
+  font-size: 0.75rem;
+  color: #7a7268;
+  margin-left: 0.35rem;
 }
 
 .footer-copy {
@@ -722,6 +862,7 @@ img {
   .about,
   .experience,
   .competencies,
+  .contact,
   .qr-section {
     padding: 5rem 0;
   }
@@ -741,6 +882,25 @@ img {
   .footer-inner {
     flex-direction: column;
     text-align: center;
+  }
+
+  .footer-contact {
+    align-items: center;
+  }
+
+  .contact-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+
+  .contact-label {
+    white-space: normal;
+  }
+
+  .qr-image {
+    width: 220px;
+    height: 220px;
   }
 }
 
@@ -769,10 +929,27 @@ img {
   .qr-card {
     padding: 2rem 1.25rem 1.5rem;
   }
+
+  .qr-image {
+    width: 200px;
+    height: 200px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .btn {
+    transform: none !important;
+  }
+
+  .competency-card:hover {
+    transform: none !important;
+  }
+
+  .qr-link:hover {
+    transform: none !important;
   }
 }

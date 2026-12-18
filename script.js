@@ -11,7 +11,7 @@ const experience = [
     type: "Current",
     description:
       "Responsible for business development and consultancy activities supporting organizational growth. My work spans sales strategy, client relationship management, marketing coordination, and training operations, bridging business development with day-to-day operational execution.",
-    highlights: [
+    responsibilities: [
       "Business Development & Client Relationship Management — managing leads, client communication, and follow-up activities.",
       "Sales Strategy & Lead Generation — conducting market and competitor research to support B2B prospect research and client acquisition.",
       "Marketing Campaign Planning & Coordination — preparing proposals, course profiles, contracts, and business documents; supporting marketing content and promotional materials.",
@@ -27,7 +27,7 @@ const experience = [
     type: "Part-time",
     description:
       "Supported daily office operations, customer service, and administrative coordination, including customer inquiries, appointment scheduling, payment recording, and administrative record maintenance.",
-    highlights: [
+    responsibilities: [
       "Customer Service & Client Engagement — handling customer inquiries and follow-ups.",
       "Operations Coordination — managing appointments, interview scheduling, and daily office operations.",
       "Administrative Records — recording payments and maintaining documentation.",
@@ -35,43 +35,68 @@ const experience = [
   },
 ];
 
-/* ---------- Competencies Data ---------- */
-const competencies = [
+/* ---------- Competency Categories ---------- */
+const competencyCategories = [
   {
-    title: "Business Development",
-    desc: "Strategic planning, lead generation, and B2B business growth initiatives.",
+    category: "Business Development & Strategy",
+    items: [
+      {
+        title: "Business Development",
+        desc: "Strategic planning, lead generation, and B2B business growth initiatives.",
+      },
+      {
+        title: "Partnership Coordination",
+        desc: "Institutional relations, partnership development, and stakeholder communication.",
+      },
+    ],
   },
   {
-    title: "Sales & Lead Generation",
-    desc: "Sales strategy development, prospect research, and client acquisition.",
+    category: "Sales & Client Relationship Management",
+    items: [
+      {
+        title: "Sales & Lead Generation",
+        desc: "Sales strategy development, prospect research, and client acquisition.",
+      },
+      {
+        title: "Client Relationship Management",
+        desc: "Corporate communication, client engagement, and professional follow-up.",
+      },
+    ],
   },
   {
-    title: "Marketing Strategy",
-    desc: "Campaign planning, promotional content, and brand visibility support.",
+    category: "Marketing & Digital Marketing",
+    items: [
+      {
+        title: "Marketing Strategy",
+        desc: "Campaign planning, promotional content, and brand visibility support.",
+      },
+      {
+        title: "Corporate Communication",
+        desc: "Professional correspondence, proposal writing, and business documentation.",
+      },
+    ],
   },
   {
-    title: "Client Relationship Management",
-    desc: "Corporate communication, client engagement, and professional follow-up.",
+    category: "Training Programs & Operations Management",
+    items: [
+      {
+        title: "Training Operations",
+        desc: "Training program scheduling, trainer coordination, and session delivery support.",
+      },
+      {
+        title: "Project Coordination",
+        desc: "Training program coordination, operational records, and project execution.",
+      },
+    ],
   },
   {
-    title: "Partnership Coordination",
-    desc: "Institutional relations, partnership development, and stakeholder communication.",
-  },
-  {
-    title: "Project Coordination",
-    desc: "Training program coordination, operational records, and project execution.",
-  },
-  {
-    title: "Training Operations",
-    desc: "Training program scheduling, trainer coordination, and session delivery support.",
-  },
-  {
-    title: "Corporate Communication",
-    desc: "Professional correspondence, proposal writing, and business documentation.",
-  },
-  {
-    title: "Reporting & Performance Tracking",
-    desc: "Sales performance tracking, lead data maintenance, and operational reporting.",
+    category: "Business Operations & Coordination",
+    items: [
+      {
+        title: "Reporting & Performance Tracking",
+        desc: "Sales performance tracking, lead data maintenance, and operational reporting.",
+      },
+    ],
   },
 ];
 
@@ -89,9 +114,9 @@ function renderExperience() {
             <span class="job-period">${job.period}</span>
           </div>
           <h3>${job.role}</h3>
-          <p>${job.description}</p>
-          <ul class="job-highlights">
-            ${job.highlights.map((h) => `<li>${h}</li>`).join("")}
+          <p class="job-description">${job.description}</p>
+          <ul class="job-responsibilities">
+            ${job.responsibilities.map((r) => `<li>${r}</li>`).join("")}
           </ul>
         </div>
       </article>
@@ -100,16 +125,27 @@ function renderExperience() {
     .join("");
 }
 
-/* ---------- Render Competencies ---------- */
+/* ---------- Render Competencies (grouped by category) ---------- */
 function renderCompetencies() {
   const container = document.getElementById("competencies-grid");
-  container.innerHTML = competencies
+  container.innerHTML = competencyCategories
     .map(
-      (c) => `
-      <article class="competency-card">
-        <h3>${c.title}</h3>
-        <p>${c.desc}</p>
-      </article>
+      (cat) => `
+      <div class="competency-category">
+        <h3 class="competency-category-title">${cat.category}</h3>
+        <div class="competency-category-grid">
+          ${cat.items
+            .map(
+              (c) => `
+              <article class="competency-card">
+                <h4>${c.title}</h4>
+                <p>${c.desc}</p>
+              </article>
+            `
+            )
+            .join("")}
+        </div>
+      </div>
     `
     )
     .join("");

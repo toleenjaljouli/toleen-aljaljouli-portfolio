@@ -11,9 +11,10 @@ A clean, minimalist, responsive static website built with HTML, CSS and vanilla 
 1. **Hero**: professional portrait, name, headline, introduction and email
 2. **About**: professional background
 3. **Professional Experience**: timeline (Manageperts; Al-Furqan Engineering Company)
-4. **Core Competencies**: grid of professional strengths
-5. **QR Code**: "Scan to View My Portfolio", with PNG and SVG downloads
-6. **Footer**: professional email, `toleenjaljouli@manageperts.com`
+4. **Core Competencies**: organized into professional categories
+5. **Contact & Networking**: email, LinkedIn placeholder, "Let's Connect" CTA
+6. **QR Code**: "Scan to View My Portfolio", clickable QR code with PNG and SVG downloads
+7. **Footer**: professional email, `toleenjaljouli@manageperts.com`
 
 ## Design
 
@@ -37,7 +38,7 @@ It has no retouching or AI generation. The original is kept in the repository an
 portfolio/
 ├── index.html
 ├── style.css
-├── script.js              # experience & competencies data, mobile menu
+├── script.js              # experience data, competencies, mobile menu, scroll spy
 ├── toleen-portrait.jpg    # cropped portrait used on the site
 ├── toleen.jpeg            # original photo (source, not deployed)
 ├── favicon.svg
@@ -66,8 +67,10 @@ npx vercel --prod
 
 ## Editing content
 
-Experience and competencies are in the data arrays at the top of `script.js`.
+Experience data and competency categories are in the data arrays at the top of `script.js`.
 All other text is in `index.html`.
+
+The QR code in `QR-Code/` points to the live portfolio URL. Regenerate if the URL changes.
 
 ## License
 
