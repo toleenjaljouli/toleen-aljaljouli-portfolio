@@ -1,0 +1,5 @@
+# Files not published to the live site
+*.pdf
+toleen.jpeg
+README.md
+.gitignore

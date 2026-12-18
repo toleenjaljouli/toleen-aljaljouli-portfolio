@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Toleen Al-Jaljouli — Business Development & Marketing Professional. Connecting business opportunities with strategic execution through sales, client relationships, marketing, and business operations."
+  />
+  <meta name="author" content="Toleen Al-Jaljouli" />
+  <title>Toleen Al-Jaljouli | Business Development & Marketing Professional</title>
+  <link rel="shortcut icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip to content -->
+  <a href="#content" class="skip-link">Skip to content</a>
+
+  <!-- Header / Navigation -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Home">TA<span>.</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#competencies">Competencies</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="content">
+
+    <!-- Hero -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="hero-kicker">Business Development &amp; Marketing Professional</span>
+          <h1 class="hero-heading" id="hero-heading">Toleen <span class="nowrap">Al-Jaljouli</span></h1>
+          <p class="hero-lead">
+            Connecting business opportunities with strategic execution through sales,
+            client relationships, marketing, and business operations.
+          </p>
+          <div class="hero-actions">
+            <a href="#experience" class="btn btn-primary">View Experience</a>
+            <a href="mailto:toleenjaljouli@manageperts.com" class="btn btn-outline">Email Me</a>
+          </div>
+          <div class="hero-email">
+            <span class="label">Email</span>
+            <a href="mailto:toleenjaljouli@manageperts.com">toleenjaljouli@manageperts.com</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="photo-frame">
+            <img
+              src="toleen-portrait.jpg"
+              alt="Portrait of Toleen Al-Jaljouli"
+              class="profile-photo"
+              loading="eager"
+              fetchpriority="high"
+              width="820"
+              height="1024"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">About</span>
+          <h2 class="section-title" id="about-heading">Professional Background</h2>
+        </div>
+        <div class="about-content">
+          <p>
+            Business Development professional with a practical, hands-on approach to driving growth.
+            I combine business development, client communication, sales coordination, marketing,
+            and training operations to connect opportunities with results.
+          </p>
+          <p>
+            My work bridges strategy and execution — from building client relationships and
+            coordinating campaigns to managing training programs and supporting day-to-day
+            operations with clear communication and organized delivery.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section class="experience" id="experience" aria-labelledby="exp-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Experience</span>
+          <h2 class="section-title" id="exp-heading">Professional Experience</h2>
+        </div>
+        <div class="timeline" id="timeline">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Competencies -->
+    <section class="competencies" id="competencies" aria-labelledby="comp-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Strengths</span>
+          <h2 class="section-title" id="comp-heading">Core Competencies</h2>
+        </div>
+        <div class="competencies-grid" id="competencies-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- QR Code Section -->
+    <section class="qr-section" id="qr" aria-labelledby="qr-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Share</span>
+          <h2 class="section-title" id="qr-heading">My Portfolio QR Code</h2>
+        </div>
+        <div class="qr-wrapper">
+          <div class="qr-card">
+            <div class="qr-placeholder" id="qr-placeholder">
+              <p class="qr-note">QR code will appear here once the live portfolio URL is confirmed.</p>
+            </div>
+            <p class="qr-caption">Scan to View My Portfolio</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">TA<span>.</span></div>
+      <div class="footer-contact">
+        <a href="mailto:toleenjaljouli@manageperts.com" class="footer-email">
+          toleenjaljouli@manageperts.com
+        </a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> Toleen Al-Jaljouli. Business Development &amp; Marketing Professional.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

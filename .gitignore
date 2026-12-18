@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+.out/
+.next/
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Misc
+coverage/
+.nyc_output/
+
+# Deployment / local tooling
+.vercel/
+.claude/
+
+# Private documents (CV etc.) — not part of the public site
+*.pdf

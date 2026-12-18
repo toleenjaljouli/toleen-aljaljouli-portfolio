@@ -1,0 +1,73 @@
+# Toleen Al-Jaljouli — Portfolio
+
+Personal portfolio of **Toleen Al-Jaljouli**, Business Development & Marketing Professional.
+
+A clean, minimalist, responsive static website built with HTML, CSS and vanilla JavaScript. It has no build step and no dependencies.
+
+**Live site:** _LIVE_URL_
+
+## Sections
+
+1. **Hero**: professional portrait, name, headline, introduction and email
+2. **About**: professional background
+3. **Professional Experience**: timeline (Manageperts; Al-Furqan Engineering Company)
+4. **Core Competencies**: grid of professional strengths
+5. **QR Code**: "Scan to View My Portfolio", with PNG and SVG downloads
+6. **Footer**: professional email, `toleenjaljouli@manageperts.com`
+
+## Design
+
+| Role            | Color     |
+|-----------------|-----------|
+| Background      | `#f8f5f0` warm ivory |
+| Surface tint    | `#f1ebe2` light oak  |
+| Text            | `#1f1c19` deep charcoal |
+| Secondary text  | `#5f5850` |
+| Accent          | `#8a6a4c` muted bronze |
+
+The palette is taken from the profile photo (oak panelling, stone-grey scarf, charcoal suit).
+Type is **Cormorant Garamond** for headings and **Inter** for body text.
+
+The portrait `toleen-portrait.jpg` is a head-and-shoulders crop of the original photo `toleen.jpeg`.
+It has no retouching or AI generation. The original is kept in the repository and is not deployed.
+
+## Project structure
+
+```
+portfolio/
+├── index.html
+├── style.css
+├── script.js              # experience & competencies data, mobile menu
+├── toleen-portrait.jpg    # cropped portrait used on the site
+├── toleen.jpeg            # original photo (source, not deployed)
+├── qr-code.png            # high-resolution QR (2048 px)
+├── qr-code.svg            # vector QR for print
+├── favicon.svg
+├── .gitignore
+└── .vercelignore
+```
+
+## Local preview
+
+```bash
+npx serve .
+# or
+python -m http.server 8000
+```
+
+## Deployment
+
+Hosted on **Vercel** as a static site. To redeploy from this folder:
+
+```bash
+npx vercel --prod
+```
+
+## Editing content
+
+Experience and competencies are in the data arrays at the top of `script.js`.
+All other text is in `index.html`.
+
+## License
+
+© Toleen Al-Jaljouli. All rights reserved.
