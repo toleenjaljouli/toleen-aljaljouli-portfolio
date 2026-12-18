@@ -4,7 +4,7 @@ Personal portfolio of **Toleen Al-Jaljouli**, Business Development & Marketing P
 
 A clean, minimalist, responsive static website built with HTML, CSS and vanilla JavaScript. It has no build step and no dependencies.
 
-**Live site:** _LIVE_URL_
+**Live site:** https://portfolio-phi-ivory-d0g97g3y2t.vercel.app
 
 ## Sections
 
@@ -40,9 +40,10 @@ portfolio/
 ├── script.js              # experience & competencies data, mobile menu
 ├── toleen-portrait.jpg    # cropped portrait used on the site
 ├── toleen.jpeg            # original photo (source, not deployed)
-├── qr-code.png            # high-resolution QR (2048 px)
-├── qr-code.svg            # vector QR for print
 ├── favicon.svg
+├── QR-Code/
+│   ├── qr-code.png        # high-resolution QR (2048 px)
+│   └── qr-code.svg        # vector QR for print
 ├── .gitignore
 └── .vercelignore
 ```

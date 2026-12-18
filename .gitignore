@@ -37,3 +37,6 @@ coverage/
 
 # Private documents (CV etc.) — not part of the public site
 *.pdf
+
+.vercel
+.env*
